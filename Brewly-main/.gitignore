@@ -1,0 +1,67 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+**/packages/flutter/lib/
+**/packages/flutter/bin/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+flutter_*.log
+linked_*.ds
+unlinked.ds
+unlinked_spec.ds
+
+# Web related
+lib/generated_plugin_registrant.dart
+
+# Android related
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# iOS/Xcode related
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/Debug.xcconfig
+**/ios/Flutter/Release.xcconfig
+**/ios/Runner/Debug.app/
+**/ios/Runner/Release.app/
+**/ios/Pods/
+**/ios/Podfile.lock
+**/ios/Runner.xcworkspace/
+
+# Linux
+**/linux/build/
+**/linux/.dart_tool/
+
+# macOS
+**/macos/build/
+**/macos/.dart_tool/
+**/macos/Podfile.lock
+**/macos/Pods/
+**/macos/Runner.xcworkspace/
+**/macos/Runner.xcodeproj/
+**/macos/Flutter/App.xcconfig
+**/macos/Flutter/Debug.xcconfig
+**/macos/Flutter/Release.xcconfig
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+**/windows/flutter/generated_plugin_registrant.dart
+**/windows/runner/CMakeCache.txt
+**/windows/runner/Debug/
+**/windows/runner/Release/
+
+# Coverage
+coverage/
+
+# VS Code
+.vscode/
+
+.idea/
+*.iml
+# Widget Preview related
+.widget_preview/
